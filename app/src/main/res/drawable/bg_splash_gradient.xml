@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Minimalist Deep dark base (Obsidian Midnight) without blobs -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/dark_bg_deep" />
+        </shape>
+    </item>
+</layer-list>

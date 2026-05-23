@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "898913917626",
+    "project_id": "smartapp-48223",
+    "storage_bucket": "smartapp-48223.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898913917626:android:ece2f963494226802cc083",
+        "android_client_info": {
+          "package_name": "com.example.smartapp_elouedrhiri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8iGzXTD2vsH0uVLTYQlADuQp2w6tDhcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

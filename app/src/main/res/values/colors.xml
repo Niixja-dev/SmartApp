@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ========== Dark Premium Palette (Colder & Darker) ========== -->
+    <!-- Backgrounds -->
+    <color name="dark_bg_deep">#060814</color>
+    <color name="dark_bg_surface">#0D1126</color>
+    <color name="dark_bg_card">#141A35</color>
+    <color name="dark_bg_elevated">#1E2548</color>
+    <color name="dark_bg_input">#10152F</color>
+
+    <!-- Brand: Cold Cyber Indigo → Cyan gradient -->
+    <color name="brand_primary">#6366F1</color>
+    <color name="brand_primary_light">#818CF8</color>
+    <color name="brand_secondary">#06B6D4</color>
+    <color name="brand_secondary_light">#22D3EE</color>
+    <color name="brand_accent">#3B82F6</color>
+    <color name="brand_primary_glow">#406366F1</color>
+    <color name="brand_primary_subtle">#1A6366F1</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0C0</color>
+    <color name="text_tertiary">#6E6E80</color>
+    <color name="text_on_brand">#FFFFFF</color>
+
+    <!-- Glassmorphism -->
+    <color name="glass_bg">#26FFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_bg_dark">#1AFFFFFF</color>
+
+    <!-- Status -->
+    <color name="status_open">#10B981</color>
+    <color name="status_open_bg">#1510B981</color>
+    <color name="status_closed">#EF4444</color>
+    <color name="status_closed_bg">#15EF4444</color>
+    <color name="status_rating">#F59E0B</color>
+
+    <!-- Dividers / borders -->
+    <color name="divider">#22FFFFFF</color>
+    <color name="border_subtle">#1AFFFFFF</color>
+
+    <!-- ========== Material3 Tokens (mapped to dark palette) ========== -->
+    <color name="md_primary">@color/brand_primary</color>
+    <color name="md_onPrimary">#FFFFFF</color>
+    <color name="md_primaryContainer">#1B1D4B</color>
+    <color name="md_onPrimaryContainer">#E0E7FF</color>
+
+    <color name="md_secondary">@color/brand_secondary</color>
+    <color name="md_onSecondary">#FFFFFF</color>
+    <color name="md_secondaryContainer">#083344</color>
+    <color name="md_onSecondaryContainer">#CFFAFE</color>
+
+    <color name="md_tertiary">#3B82F6</color>
+    <color name="md_onTertiary">#FFFFFF</color>
+    <color name="md_tertiaryContainer">#1E3A8A</color>
+    <color name="md_onTertiaryContainer">#DBEAFE</color>
+
+    <color name="md_error">#EF4444</color>
+    <color name="md_onError">#FFFFFF</color>
+    <color name="md_errorContainer">#7F1D1D</color>
+    <color name="md_onErrorContainer">#FEE2E2</color>
+
+    <color name="md_background">#060814</color>
+    <color name="md_onBackground">#FFFFFF</color>
+    <color name="md_surface">#0D1126</color>
+    <color name="md_onSurface">#FFFFFF</color>
+    <color name="md_surfaceVariant">#141A35</color>
+    <color name="md_onSurfaceVariant">#B0B0C0</color>
+
+    <color name="md_outline">#6E6E80</color>
+    <color name="md_outlineVariant">#33FFFFFF</color>
+    <color name="md_inverseSurface">#E8E8EE</color>
+    <color name="md_inverseOnSurface">#060814</color>
+    <color name="md_inversePrimary">@color/brand_primary</color>
+
+    <color name="md_surfaceDim">#060814</color>
+    <color name="md_surfaceBright">#1E2548</color>
+    <color name="md_surfaceContainerLowest">#060814</color>
+    <color name="md_surfaceContainerLow">#0D1126</color>
+    <color name="md_surfaceContainer">#141A35</color>
+    <color name="md_surfaceContainerHigh">#1E2548</color>
+    <color name="md_surfaceContainerHighest">#293260</color>
+
+    <!-- Legacy brand helpers -->
+    <color name="colorPrimary">@color/brand_primary</color>
+    <color name="colorPrimaryDark">#0F172A</color>
+    <color name="colorAccent">@color/brand_secondary</color>
+    <color name="colorBackground">#060814</color>
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#B0B0C0</color>
+    <color name="colorSuccess">#10B981</color>
+    <color name="colorDanger">#EF4444</color>
+    <color name="colorCardBg">#141A35</color>
+    <color name="colorOpen">#10B981</color>
+    <color name="colorOpenBg">#1510B981</color>
+    <color name="colorClosed">#EF4444</color>
+    <color name="colorClosedBg">#15EF4444</color>
+    <color name="colorRating">#F59E0B</color>
+    <color name="colorDivider">#22FFFFFF</color>
+</resources>
